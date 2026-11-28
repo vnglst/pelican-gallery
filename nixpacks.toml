@@ -1,5 +1,6 @@
 [phases.setup]
-nixPkgs = ["go_1_21", "curl"]
+nixPkgs = ["go_1_27", "curl"]
+nixpkgsArchive = "78cc855faf4382e44b781c23bf9f456b924ef0e2"
 
 [phases.install]
 cmds = ["make install"]

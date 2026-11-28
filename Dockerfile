@@ -3,7 +3,7 @@
 FROM --platform=$BUILDPLATFORM alpine:3.24@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf AS tailwind
 
 ARG BUILDARCH
-ARG TAILWIND_VERSION=v4.3.3
+ARG TAILWIND_VERSION=v4.3.5
 
 RUN apk add --no-cache curl \
     && case "$BUILDARCH" in \
@@ -16,7 +16,7 @@ RUN apk add --no-cache curl \
         --output /tailwindcss \
     && chmod +x /tailwindcss
 
-FROM --platform=$BUILDPLATFORM golang:1.27.3-bookworm@sha256:dc0963f32053e4bc451d24d87e3892d42d01021b61f093e98eb95c0352bb84b0 AS build
+FROM --platform=$BUILDPLATFORM golang:1.27.4-bookworm@sha256:ce59b41415e2524ae99926fe1f37ce48ba8c194dcbd2a56a65436cdcefa2bd34 AS build
 
 ARG TARGETOS
 ARG TARGETARCH

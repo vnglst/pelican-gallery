@@ -119,7 +119,7 @@ The project uses Tailwind CSS v4 with a CSS-first configuration:
 
 ### Technology Stack
 
-- **Backend**: Go 1.21+ with standard library routing
+- **Backend**: Go 1.26+ with standard library routing
 - **Frontend**: Preact with HTM (no build step required)
 - **Styling**: Tailwind CSS v4 with CSS-first configuration
 - **Database**: SQLite with normalized schema
